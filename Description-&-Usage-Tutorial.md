@@ -18,9 +18,3 @@ Now you can modify variables which you need to! After you done with editing, sav
 * Added extra buttons in menu for better comfort (such as Save As)
 * Indicators such as: count of variables, path to current savegame and more!
 * And much more!
-
-## Program description 
-### Settings
-* Game folder - It's not necessary to setup it, but it useful for quick loading savegames.
-* Language. 
-* Checkbox "Make backups" - will create a backup of every savegame and keep in GSE/Backups folder. (Will work only in GSE 1.3+ version)
